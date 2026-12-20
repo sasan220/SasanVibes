@@ -16,4 +16,4 @@ Mod jest darmowy do grania, ale nie wolno go przerabiać ani wrzucać w inne mie
 szczegóły w pliku [LICENSE.txt](LICENSE.txt). Kod źródłowy nie jest publiczny.
 
 ## Kontakt
-discord: -sasan220-
+discord: ssasan220
