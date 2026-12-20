@@ -14,3 +14,6 @@ Wrzuć plik do folderu `mods`. Kolejne wersje mod pobierze sam
 ## Licencja
 Mod jest darmowy do grania, ale nie wolno go przerabiać ani wrzucać w inne miejsca –
 szczegóły w pliku [LICENSE.txt](LICENSE.txt). Kod źródłowy nie jest publiczny.
+
+## Kontakt
+discord: _sasan220_
